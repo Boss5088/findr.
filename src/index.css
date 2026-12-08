@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-forest: #285943;
+  --color-forest-hover: #1f4634;
+  --color-forest-deep: #173728;
+  --color-charcoal: #303A33;
+  --color-muted: #5A665E;
+  --color-subtle: #F8FAF7;
+  --color-sage: #DCE9DF;
+  --color-sage-soft: #EDF4EE;
+  --color-lime-dot: #65D813;
+  --color-hairline: #E3EAE4;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #303A33;
+    background-color: #FFFFFF;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #285943;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #285943;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth range slider styled in forest green */
+input[type="range"].findr-slider {
+  accent-color: #285943;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

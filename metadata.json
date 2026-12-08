@@ -1,0 +1,8 @@
+{
+  "name": "findr.",
+  "description": "Lost something? Let findr find it. An AI-powered Lost & Found platform with multimodal image intelligence, explainable matching, and private ownership verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
